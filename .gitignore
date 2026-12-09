@@ -1,0 +1,20 @@
+# Local configuration and secrets
+/backend/config/config.php
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Logs, caches and editor files
+*.log
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local exports and backups (keep the supplied SQL schema tracked)
+/backups/
+/frontend_backup/
+*.sql.bak
+*.zip
