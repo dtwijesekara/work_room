@@ -2,7 +2,7 @@
 session_set_cookie_params(['httponly'=>true, 'samesite'=>'Lax', 'secure'=>!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off']);
 session_start();
 header('Content-Type: application/json; charset=utf-8');
-// The frontend uses a same-origin relative API URL, so CORS is not required.
+// The frontend uses a same origin 
 header('Cache-Control: no-store');
 if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') { http_response_code(204); exit; }
 
